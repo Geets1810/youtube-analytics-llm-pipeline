@@ -26,6 +26,9 @@ Glue Workflow
         ↓
 Athena (Analytics & Query Layer)
 
+![yt](https://github.com/user-attachments/assets/faad3009-ede0-41f3-aaf8-d7c056cffd3a)
+
+
 ##Data Layers
 
 Bronze:	Raw YouTube API snapshot (JSON in S3)
